@@ -1,0 +1,3 @@
+  srv-01 , used=20 , total=30  
+SRV-02,used=173,total=150
+  Srv-03,used=57,total=100
